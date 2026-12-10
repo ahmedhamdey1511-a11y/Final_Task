@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Academic report on CSS: How to Change Colors, Fonts, and Website Designs by Ahmed Hamdy El-Riashy Raghib.">
+    <title>CSS: How to Change Colors, Fonts, and Website Designs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <nav class="navbar" aria-label="Main Navigation">
+        <div class="nav-container">
+            <a href="#top" class="nav-brand">
+                <img src="css-logo.svg" alt="CSS3 Logo" class="nav-logo" width="28" height="28">
+                <span>CSS Report</span>
+            </a>
+
+            <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="#introduction" class="nav-link">Introduction</a></li>
+                    <li><a href="#what-is-css" class="nav-link">What Is CSS?</a></li>
+                    <li><a href="#colors" class="nav-link">Colors</a></li>
+                    <li><a href="#fonts" class="nav-link">Fonts</a></li>
+                    <li><a href="#elements" class="nav-link">Elements</a></li>
+                    <li><a href="#responsive" class="nav-link">Responsive</a></li>
+                    <li><a href="#references" class="nav-link">References</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button type="button" id="welcomeBtn" class="btn btn-accent">
+                        Welcome
+                    </button>
+                    <button type="button" id="themeToggle" class="btn btn-theme" aria-label="Switch to Dark Mode" aria-pressed="false">
+                        <span class="theme-icon" aria-hidden="true">&#9790;</span>
+                        <span class="theme-label">Dark Mode</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="page-wrapper" id="top">
+        <!-- 1. HEADER: RESEARCH TITLE AND STUDENT INFORMATION -->
+        <header class="hero-header card">
+            <div class="hero-badge">Web Platform Academic Report</div>
+            <div class="header-logo">
+                <img src="css-logo.svg" alt="Official CSS3 Logo" width="90" height="90">
+            </div>
+            <h1>CSS: How to Change Colors, Fonts, and Website Designs</h1>
+
+            <div class="student-info">
+                <div class="student-info-item">
+                    <span class="info-label">Name</span>
+                    <span class="info-value">Ahmed Hamdy El-Riashy Raghib</span>
+                </div>
+                <div class="student-info-item">
+                    <span class="info-label">Student ID</span>
+                    <span class="info-value">2502824</span>
+                </div>
+                <div class="student-info-item">
+                    <span class="info-label">Academic Year</span>
+                    <span class="info-value">2026 / 2027</span>
+                </div>
+            </div>
+
+            <div class="hero-cta">
+                <button type="button" class="btn btn-primary" data-open-welcome>Welcome</button>
+                <a href="#introduction" class="btn btn-outline">Start Reading</a>
+            </div>
+        </header>
+
+        <main class="report-main">
+
+            <!-- 2. INTRODUCTION SECTION -->
+            <section id="introduction" class="card report-section">
+                <h2>Introduction</h2>
+                <p>
+                    In the modern world, websites have become an essential part of everyday life. People use websites for education, communication, shopping, business, and entertainment. However, a website needs more than information to be attractive and easy to use. It also needs a good design, suitable colors, readable fonts, and an organized layout.
+                </p>
+                <p>
+                    <strong>CSS</strong>, which stands for <b>Cascading Style Sheets</b>, is one of the main technologies used in web development. It controls the appearance and presentation of web pages. Using CSS, developers can change colors, fonts, backgrounds, spacing, borders, and the overall layout of a website.
+                </p>
+                <p>
+                    This report explains the meaning of <b>CSS</b>, how it works with <strong>HTML</strong>, and how it can be used to improve the appearance and usability of websites.
+                </p>
+            </section>
+
+            <!-- 3. BODY SECTION -->
+            <section id="body-overview" class="card report-section">
+                <h2>Body</h2>
+
+                <article id="what-is-css" class="report-subsection">
+                    <h3>2. What Is CSS?</h3>
+                    <p>
+                        <strong>CSS</strong> is a style sheet language used to describe how <b>HTML</b> elements should appear on a web page. While HTML provides the structure and content of a website, CSS controls its visual design.
+                    </p>
+                    <p>For example:</p>
+                    <ul>
+                        <li><strong>HTML</strong> creates a heading, paragraph, image, or button.</li>
+                        <li><strong>CSS</strong> changes the heading color, paragraph font, image size, and button appearance.</li>
+                    </ul>
+
+                    <p>CSS can be added to an HTML document in three main ways:</p>
+                    <ol>
+                        <li><b>Inline CSS:</b> Styles are written directly inside an HTML element using the <code>style</code> attribute.</li>
+                        <li><b>Internal CSS:</b> Styles are written inside a <code>&lt;style&gt;</code> element in the HTML document.</li>
+                        <li><b>External CSS:</b> Styles are written in a separate file with a <code>.css</code> extension and connected to the HTML document. This method is commonly preferred for larger websites because it makes the design easier to manage and update.</li>
+                    </ol>
+
+                    <!-- Simple Table to Summarize/Compare Work -->
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Method</th>
+                                    <th>Where Styles Are Placed</th>
+                                    <th>Best Used For</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Inline CSS</strong></td>
+                                    <td>Directly inside an HTML element using the <code>style</code> attribute</td>
+                                    <td>Quick testing or styling a single individual element</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Internal CSS</strong></td>
+                                    <td>Inside the <code>&lt;style&gt;</code> tag within the HTML <code>&lt;head&gt;</code> section</td>
+                                    <td>Single-page websites with unique styles</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>External CSS</strong></td>
+                                    <td>In a separate <code>.css</code> file connected via the <code>&lt;link&gt;</code> tag</td>
+                                    <td>Large and multi-page websites for consistency and easy updates</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </article>
+
+                <article id="colors" class="report-subsection">
+                    <h3>3. Changing Website Colors Using CSS</h3>
+                    <p>
+                        Colors are important in website design because they attract attention, communicate meaning, and create a visual identity.
+                    </p>
+                    <p>CSS provides several ways to define colors, including:</p>
+                    <ul>
+                        <li><b>Color names</b>, such as <code>red</code>, <code>blue</code>, and <code>green</code>.</li>
+                        <li><b>HEX values</b>, such as <code>#FF0000</code>.</li>
+                        <li><b>RGB values</b>, such as <code>rgb(255, 0, 0)</code>.</li>
+                    </ul>
+
+                    <!-- Image for Color Formats -->
+                    <figure class="img-container">
+                        <img src="color-models.svg" alt="Illustration of CSS Color Definition Methods: Color Names, HEX Values, and RGB Values">
+                        <figcaption class="img-caption">Figure 1: Common CSS Color Formats (Color Names, HEX Codes, and RGB)</figcaption>
+                    </figure>
+
+                    <p>
+                        The <code>color</code> property changes text color, while <code>background-color</code> changes the background of an element.
+                    </p>
+
+                    <p><strong>Example:</strong></p>
+<pre><code>body { 
+    background-color: #f2f2f2; 
+} 
+ 
+h1 { 
+    color: blue; 
+} 
+ 
+p { 
+    color: #333333; 
+}</code></pre>
+
+                    <!-- Live Output Preview: Color Example -->
+                    <div class="live-preview">
+                        <div class="preview-bar">
+                            <span class="preview-dot dot-red"></span>
+                            <span class="preview-dot dot-yellow"></span>
+                            <span class="preview-dot dot-green"></span>
+                            <span>Live Output Preview: Color &amp; Background Example</span>
+                        </div>
+                        <div class="preview-body preview-color-demo">
+                            <p class="preview-color-heading">Heading in Blue (#0000FF)</p>
+                            <p class="preview-color-text">This paragraph text appears in dark gray (#333333) over a light gray background (#f2f2f2), ensuring comfortable contrast and readability.</p>
+                        </div>
+                    </div>
+
+                    <p>
+                        In this example, the webpage has a light gray background, the main heading appears in blue, and the paragraph text appears in dark gray.
+                    </p>
+                    <p>
+                        Choosing suitable colors helps create a professional and comfortable user experience. Designers should also consider contrast to make text easy to read.
+                    </p>
+                </article>
+
+                <article id="fonts" class="report-subsection">
+                    <h3>4. Changing Fonts and Text Styles</h3>
+                    <p>
+                        Fonts have a major effect on the readability and appearance of a website. CSS allows developers to control different text properties, including:
+                    </p>
+                    <ul>
+                        <li><code>font-family</code>: Defines the type of font.</li>
+                        <li><code>font-size</code>: Controls the size of the text.</li>
+                        <li><code>font-weight</code>: Controls how bold or light the text appears.</li>
+                        <li><code>font-style</code>: Makes text normal or italic.</li>
+                        <li><code>text-align</code>: Controls text alignment.</li>
+                        <li><code>text-decoration</code>: Adds or removes decorations such as underlines.</li>
+                    </ul>
+
+                    <!-- Image for Typography -->
+                    <figure class="img-container">
+                        <img src="typography-styles.svg" alt="Illustration comparing Sans-Serif heading typography with Serif paragraph typography">
+                        <figcaption class="img-caption">Figure 2: Typography Comparison — Arial (Sans-Serif) vs. Georgia (Serif)</figcaption>
+                    </figure>
+
+                    <p><strong>Example:</strong></p>
+<pre><code>h1 { 
+    font-family: Arial, sans-serif; 
+    font-size: 32px; 
+    font-weight: bold; 
+    text-align: center; 
+} 
+ 
+p { 
+    font-family: Georgia, serif; 
+    font-size: 18px; 
+    line-height: 1.6; 
+}</code></pre>
+
+                    <!-- Live Output Preview: Typography Example -->
+                    <div class="live-preview">
+                        <div class="preview-bar">
+                            <span class="preview-dot dot-red"></span>
+                            <span class="preview-dot dot-yellow"></span>
+                            <span class="preview-dot dot-green"></span>
+                            <span>Live Output Preview: Typography &amp; Text Alignment</span>
+                        </div>
+                        <div class="preview-body preview-typography-demo">
+                            <p class="preview-typo-heading">
+                                Centered Bold Arial Heading
+                            </p>
+                            <p class="preview-typo-text">
+                                This paragraph text is styled with the Georgia serif font family at 18px font-size. Notice how the generous 1.6 line-height provides ample vertical breathing room between each line, making continuous reading effortless and clear.
+                            </p>
+                        </div>
+                    </div>
+
+                    <p>
+                        This code makes the heading large, bold, and centered. It also gives the paragraph a different font and increases the space between lines to improve readability.
+                    </p>
+                </article>
+
+                <article id="elements" class="report-subsection">
+                    <h3>5. Designing Website Elements</h3>
+                    <p>
+                        CSS can control the appearance of almost every element on a website. It can be used to design buttons, cards, navigation menus, images, and content sections.
+                    </p>
+
+                    <h4 class="subsection-label">A. Buttons</h4>
+                    <p>
+                        Buttons are important interactive elements. CSS can change their colors, sizes, borders, and shapes.
+                    </p>
+<pre><code>button { 
+    background-color: #007bff; 
+    color: white; 
+    padding: 12px 24px; 
+    border: none; 
+    border-radius: 8px; 
+    cursor: pointer; 
+}</code></pre>
+
+                    <!-- Live Preview: Buttons Comparison -->
+                    <div class="live-preview">
+                        <div class="preview-bar">
+                            <span class="preview-dot dot-red"></span>
+                            <span class="preview-dot dot-yellow"></span>
+                            <span class="preview-dot dot-green"></span>
+                            <span>Live Visual Comparison: HTML Default Button vs. CSS Styled Button</span>
+                        </div>
+                        <div class="preview-body">
+                            <div class="comparison-grid">
+                                <div class="comparison-item">
+                                    <p class="comparison-label">Without CSS (Browser Default):</p>
+                                    <button type="button" class="demo-btn-unstyled">Default Button</button>
+                                </div>
+                                <div class="comparison-item">
+                                    <p class="comparison-label comparison-label-styled">With CSS (Modern Styled):</p>
+                                    <button type="button" class="demo-btn-styled">Styled Button</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h4 class="subsection-label">B. Borders and Backgrounds</h4>
+                    <p>
+                        Developers can add borders, background colors, and rounded corners to make website sections more attractive.
+                    </p>
+<pre><code>.card { 
+    background-color: white; 
+    border: 1px solid #ddd; 
+    border-radius: 12px; 
+    padding: 20px; 
+}</code></pre>
+
+                    <!-- Live Preview: Card Component -->
+                    <div class="live-preview">
+                        <div class="preview-bar">
+                            <span class="preview-dot dot-red"></span>
+                            <span class="preview-dot dot-yellow"></span>
+                            <span class="preview-dot dot-green"></span>
+                            <span>Live Output Preview: Rendered Card Component (.card)</span>
+                        </div>
+                        <div class="preview-body preview-card-stage">
+                            <div class="demo-card">
+                                <div class="demo-card-title">Web Design Card</div>
+                                <p>This card demonstrates a crisp white background, subtle border, rounded 12px corners, and comfortable 20px internal padding.</p>
+                                <button type="button" class="demo-btn-styled demo-btn-compact">Card Action</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h4 class="subsection-label">C. Spacing and Layout</h4>
+                    <p>
+                        CSS uses the <strong>Box Model</strong> to control the size and spacing of elements. Its main parts are:
+                    </p>
+                    <ul>
+                        <li><strong>Content:</strong> The actual text or image.</li>
+                        <li><strong>Padding:</strong> The space between the content and the border.</li>
+                        <li><strong>Border:</strong> The line surrounding the element.</li>
+                        <li><strong>Margin:</strong> The space outside the border.</li>
+                    </ul>
+
+                    <!-- Image for the Box Model -->
+                    <figure class="img-container">
+                        <img src="box-model.svg" alt="Diagram of the CSS Box Model illustrating Content, Padding, Border, and Margin">
+                        <figcaption class="img-caption">Figure 3: The CSS Box Model Structure (Margin, Border, Padding, and Content)</figcaption>
+                    </figure>
+
+                    <p>
+                        Understanding these properties helps developers organize webpage elements and create clean designs.
+                    </p>
+                </article>
+
+                <article id="responsive" class="report-subsection">
+                    <h3>6. Responsive Web Design</h3>
+                    <p>
+                        <b>Responsive Web Design</b> is an approach that makes websites work properly on different devices, including desktop computers, tablets, and smartphones.
+                    </p>
+                    <p>
+                        A website should automatically adapt to different screen sizes to provide a good user experience.
+                    </p>
+                    <p>
+                        CSS supports responsive design through <strong>flexible layouts</strong>, <strong>Flexbox</strong>, <strong>CSS Grid</strong>, and <strong>Media Queries</strong>.
+                    </p>
+
+                    <!-- Image for Responsive Design -->
+                    <figure class="img-container">
+                        <img src="responsive-demo.svg" alt="Illustration of Responsive Web Design showing desktop row layout adapting to mobile column layout">
+                        <figcaption class="img-caption">Figure 4: Responsive Layout Adaptation — Desktop (Row) vs. Mobile (Column)</figcaption>
+                    </figure>
+
+                    <p><strong>Example:</strong></p>
+<pre><code>.container { 
+    display: flex; 
+    gap: 20px; 
+} 
+ 
+@media (max-width: 600px) { 
+    .container { 
+        flex-direction: column; 
+    } 
+}</code></pre>
+
+                    <!-- Live Preview: Responsive Flex Container -->
+                    <div class="live-preview">
+                        <div class="preview-bar">
+                            <span class="preview-dot dot-red"></span>
+                            <span class="preview-dot dot-yellow"></span>
+                            <span class="preview-dot dot-green"></span>
+                            <span>Live Output Preview: Flex Container (Resizes Dynamically)</span>
+                        </div>
+                        <div class="preview-body">
+                            <div class="demo-flex-container">
+                                <div class="demo-flex-box">Box 1</div>
+                                <div class="demo-flex-box">Box 2</div>
+                                <div class="demo-flex-box">Box 3</div>
+                            </div>
+                            <p class="preview-note">
+                                (These boxes arrange horizontally on wide screens and stack vertically when the screen width is 600px or less.)
+                            </p>
+                        </div>
+                    </div>
+
+                    <p>
+                        In this example, the content appears horizontally on wider screens. When the screen width becomes 600 pixels or less, the elements are arranged vertically.
+                    </p>
+                    <p>
+                        Responsive design is important because many people access websites using mobile devices.
+                    </p>
+                </article>
+
+                <article id="importance" class="report-subsection">
+                    <h3>7. The Importance of CSS in Website Development</h3>
+                    <p>
+                        CSS offers several advantages in modern web development:
+                    </p>
+                    <ol>
+                        <li><b>Better Appearance:</b> It makes websites more attractive and professional.</li>
+                        <li><b>Easy Maintenance:</b> External CSS files allow developers to update the design in one place.</li>
+                        <li><b>Consistency:</b> The same styles can be applied to multiple pages.</li>
+                        <li><b>Responsive Design:</b> Websites can adapt to different screen sizes.</li>
+                        <li><b>Improved User Experience:</b> Clear layouts, readable text, and suitable colors make websites easier to use.</li>
+                        <li><b>Time Saving:</b> Reusable styles reduce repeated work during website development.</li>
+                    </ol>
+                </article>
+            </section>
+
+            <!-- ADDITIONAL EDUCATIONAL SECTION (TOGGLED BY SHOW MORE / SHOW LESS) -->
+            <section class="card show-more-wrapper">
+                <div class="show-more-header">
+                    <div>
+                        <h2>Additional CSS Learning Resources</h2>
+                        <p class="show-more-subtitle">Explore extra modern CSS concepts including CSS Variables, Transitions, and Accessibility Contrast Guidelines.</p>
+                    </div>
+                    <button type="button" id="toggleExtraBtn" class="btn btn-secondary" aria-expanded="false" aria-controls="extraContent">
+                        Show More
+                    </button>
+                </div>
+
+                <div id="extraContent" class="extra-content" hidden>
+                    <div class="extra-grid">
+                        <article class="extra-topic-card">
+                            <h3>CSS Custom Properties (Variables)</h3>
+                            <p>
+                                CSS variables let you store reusable values—such as brand colors, fonts, and spacing—inside <code>:root</code>. Updating one variable automatically updates every element that uses it, making Light and Dark Mode theming clean and maintainable.
+                            </p>
+<pre><code>:root {
+    --primary: #14213D;
+    --secondary: #2563EB;
+    --accent: #06B6D4;
+}
+
+.button {
+    background-color: var(--secondary);
+}</code></pre>
+                        </article>
+
+                        <article class="extra-topic-card">
+                            <h3>Smooth Transitions &amp; Micro-Interactions</h3>
+                            <p>
+                                The <code>transition</code> property animates changes smoothly over time instead of snapping abruptly. It is commonly paired with <code>:hover</code> and <code>:focus-visible</code> states to provide clear visual feedback.
+                            </p>
+<pre><code>.card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}</code></pre>
+                        </article>
+
+                        <article class="extra-topic-card">
+                            <h3>Color Contrast &amp; Web Accessibility</h3>
+                            <p>
+                                Good CSS design prioritizes accessibility so all visitors can read content comfortably. Following WCAG guidelines—maintaining at least a <strong>4.5:1</strong> contrast ratio for normal text and clear focus outlines for keyboard navigation—improves usability for everyone.
+                            </p>
+                            <ul>
+                                <li>Always use <code>box-sizing: border-box;</code> so padding and borders stay predictable.</li>
+                                <li>Use relative units like <code>rem</code> and <code>%</code> for scalable typography and layouts.</li>
+                                <li>Test designs in both Light Mode and Dark Mode to guarantee readable contrast.</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. REFERENCES SECTION -->
+            <section id="references" class="card report-section">
+                <h2>References</h2>
+                <ul class="references-list">
+                    <li>
+                        <a href="https://www.w3.org/Style/CSS/" target="_blank" rel="noopener noreferrer">
+                            World Wide Web Consortium (W3C). CSS – Cascading Style Sheets
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer">
+                            MDN Web Docs. CSS: Cascading Style Sheets
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics" target="_blank" rel="noopener noreferrer">
+                            MDN Web Docs. CSS Styling Basics
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Box_model" target="_blank" rel="noopener noreferrer">
+                            MDN Web Docs. CSS Box Model
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design" target="_blank" rel="noopener noreferrer">
+                            MDN Web Docs. Responsive Web Design
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+        </main>
+
+        <footer class="site-footer">
+            <p>&copy; 2026 / 2027 Ahmed Hamdy El-Riashy Raghib — Academic Research Report</p>
+        </footer>
+    </div>
+
+    <!-- Welcome Modal -->
+    <div id="welcomeModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="welcomeModalTitle" hidden>
+        <div class="modal-card">
+            <button type="button" id="closeModalIcon" class="modal-close-icon" aria-label="Close welcome message">&times;</button>
+            <div class="modal-badge">CSS Learning Report</div>
+            <h2 id="welcomeModalTitle">Welcome!</h2>
+            <p class="modal-message">
+                Welcome to our CSS Learning Website! Explore the world of website styling and design.
+            </p>
+            <div class="modal-actions">
+                <button type="button" id="closeModalBtn" class="btn btn-primary">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Back to Top Button -->
+    <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to top" title="Back to Top">
+        &#8593;
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
